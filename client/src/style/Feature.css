@@ -1,0 +1,140 @@
+.app-container {
+    display: flex;
+    height: 100vh;
+    transition: all 0.3s;
+}
+
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #f5f6fa;
+}
+
+.header {
+    padding: 1rem 2rem;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #4f46e5;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name {
+    font-weight: bold;
+}
+
+.user-role {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+.logout-btn {
+    background-color: #ef4444;
+    color: #fff;
+    border: none;
+    padding: 0.3rem 0.8rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 1rem;
+    font-size: 0.9rem;
+}
+
+.logout-btn:hover {
+    background-color: #dc2626;
+}
+
+.content {
+    flex: 1;
+    padding: 2rem;
+    overflow-y: auto;
+}
+
+.toggle-btn {
+    background: #4f46e5;
+    border: none;
+    border-radius: 50%;
+    padding: 0.5rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+}
+
+.toggle-btn:hover {
+    background: #4338ca;
+}
+
+
+.sidebar {
+    width: 220px;
+    background-color: #1f2937;
+    color: #fff;
+    padding: 1rem;
+    transition: width 0.3s;
+}
+
+.sidebar-closed .sidebar {
+    width: 100px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 1rem 0;
+    display: flex;
+    align-items: center;
+}
+
+.menu-icon {
+    margin-right: 1rem;
+    font-size: 18px;
+}
+
+.sidebar-closed .menu-text {
+    display: none;
+    /* hide text when collapsed */
+}
+
+.toggle-btn {
+    background: #4f46e5;
+    border: none;
+    border-radius: 50%;
+    padding: 0.5rem;
+    cursor: pointer;
+}
