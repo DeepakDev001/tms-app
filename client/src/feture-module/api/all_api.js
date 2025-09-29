@@ -6,10 +6,17 @@ export const all_api_endpoit = {
 
     createTask: "/api/add-task/taskId",
     taskList: "/api/get-task/getList",
-    testListgetById:"/api/get-specific/tasks/",
+    testListgetById: "/api/get-specific/tasks/",
     editTask: "/api/edit-task/byId/",
     deleteTask: "/api/delete-task/byId/",
     taskUpdateStatus: "/api/status-task/status/",
     taskPriority: "/api/priority-task/priority/",
+
+    //==== product
+    createProduct: "/api/add-product/productId",
+    listProduct: "/api/get-product/getList",
+    listProductGetById: "/api/get-specific-product/",
+    editProduct: "/api/edit-product/",
+    deleteProduct: "/api/delete-product/",
 
 }

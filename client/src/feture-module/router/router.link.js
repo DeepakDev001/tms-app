@@ -4,6 +4,10 @@ import AdminDashboard from "../dashboard/AdminDashboard"
 import Tasks from "../task/Tasks"
 import User from "../user/User"
 import TaskDetails from "../task/TaskDetails"
+// import ProductList from "../product/ProductList"
+import ProductPage from "../product/ProductPage"
+import OrderSuccess from "../product/OrderSuccess"
+import OrdersPage from "../order/OrdersPage"
 
 const routes = all_routes
 
@@ -31,6 +35,24 @@ export const PublicRoutes = [
         element: <User />,
         route: Route,
         roles: [ "Admin" ],
+    },
+    {
+        path: routes.product,
+        element: <ProductPage />,
+        route: Route,
+        roles: [ "Admin", "User" ],
+    },
+    {
+        path: routes.productSuccess,
+        element: <OrderSuccess />,
+        route: Route,
+        roles: [ "Admin", "User" ],
+    },
+    {
+        path: routes.order,
+        element: <OrdersPage />,
+        route: Route,
+        roles: [ "Admin", "User" ],
     },
 
 ]

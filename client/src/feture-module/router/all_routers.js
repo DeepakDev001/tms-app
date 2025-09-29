@@ -6,5 +6,9 @@ export const all_routes = {
     login: "/login",
     register: "/register",
     tasks: "/tasks",
-    tasksDetails: "/tasks-details/:taskId"
+    tasksDetails: "/tasks-details/:taskId",
+
+    product: "/product",
+    productSuccess: "/order-success/:orderId",
+    order:"/orders",
 }
